@@ -1,0 +1,12 @@
+# poids
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+runs/
+data/
+logs/
+__pycache__/
+*.bak*
+push_to_github.sh

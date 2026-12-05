@@ -1,0 +1,26 @@
+srun: job 8528375 queued and waiting for resources
+srun: job 8528375 has been allocated resources
+image xmlab1 (256, 256) codes [0, 70] named [70]
+image xmlab1 (256, 256) codes [0, 70] named [70]
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+full inputs (1, 4, 384, 384) boxes [[0.0, 0.0, 1.0, 1.0]] 19s
+full inputs (1, 4, 384, 384) boxes [[0.0, 0.0, 1.0, 1.0]] 19s
+full identity at init OK
+full identity at init OK
+full grad |vt| 2.13e+04 |cp| None |pre_proj| 477  fwd+bwd 8s
+focal inputs (1, 8, 384, 384) boxes [[0.0, 0.1899999976158142, 0.550000011920929, 0.75]] 4s
+focal identity at init OK
+focal: valid key fraction 0.339
+full grad |vt| 2.13e+04 |cp| None |pre_proj| 477  fwd+bwd 50s
+focal inputs (1, 8, 384, 384) boxes [[0.0, 0.1899999976158142, 0.550000011920929, 0.75]] 6s
+focal grad |vt| 7.41e+03 |cp| 411.02665273946224 |pre_proj| 129  fwd+bwd 65s
+prompt tail: ' the picture contain liver?<|im_end|>\n<|im_start|>assistant\n'
+label text: 'Yes<|im_end|>' answer: 'Yes'
+ALL OK
+focal identity at init OK
+focal: valid key fraction 0.339
+focal grad |vt| 7.41e+03 |cp| 411.02665273946224 |pre_proj| 129  fwd+bwd 14s
+prompt tail: ' the picture contain liver?<|im_end|>\n<|im_start|>assistant\n'
+label text: 'Yes<|im_end|>' answer: 'Yes'
+ALL OK
