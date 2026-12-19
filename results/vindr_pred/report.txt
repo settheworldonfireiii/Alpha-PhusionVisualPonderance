@@ -1,0 +1,10 @@
+VinDr-CXR-VQA, predicted boxes (CHOICE: yolo (held-out 10% of the train images; class-mean IoU)). test 1211 Qs, 694 with a predicted mask.
+type           n   base  alpha   gain  won lost       p
+all          694   25.2   45.2  +20.0  187   48 1.22e-19
+Where         66    1.5   50.0  +48.5   33    1 4.07e-08
+Which        159   20.1   33.3  +13.2   41   20 0.00717
+What         162    9.3   22.2  +13.0   27    6 0.000257
+How_many     150   14.0   23.3   +9.3   35   21  0.0614
+Is_there      84   70.2  100.0  +29.8   25    0 5.73e-07
+Yes_No        73   64.4  100.0  +35.6   26    0 3.41e-07
+base = ClinFusion alone; alpha = stage trained and tested with predicted-box masks. McNemar p (normal approx.). Judge Qwen3-14B, MediX protocol.

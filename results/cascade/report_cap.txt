@@ -1,0 +1,11 @@
+Region-cap follow-up (user 13/12): best / worst / closest-to-mean configs, caps 6 / 8 / 10, the config's 3 best cap-8 seeds. 'same data' = the capped question file equals cap 8 (no question has more regions than the cap).
+role             config               seed    cap 6    cap 8   cap 10
+best             llm_t40_organ          s0     87.1     90.1 same data
+best             llm_t40_organ          s3     89.4     89.6 same data
+best             llm_t40_organ          s5     85.4     89.3 same data
+worst            rules_t50_all          s4     87.0     87.9 same data
+worst            rules_t50_all          s2     80.3     87.7 same data
+worst            rules_t50_all          s5     87.6     87.7 same data
+closest_to_mean  rules_t40_all          s4     89.0     89.3 same data
+closest_to_mean  rules_t40_all          s1     86.4     88.7 same data
+closest_to_mean  rules_t40_all          s3     88.9     88.6 same data

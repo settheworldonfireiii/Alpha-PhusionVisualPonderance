@@ -1,0 +1,4 @@
+Box producers on RadGenome (reference = bounding box of the region mask on the slice). val = held-out 10% of the train volumes (selection); test = the 1,997 test question slices (information only).
+producer               val cls-IoU val q-IoU val Acc.5 | test cls-IoU test q-IoU test Acc.5 test found
+deimv2_ft                    0.838     0.860     0.920 |        0.859      0.896      0.966      0.998
+CHOICE: deimv2_ft (held-out val, class-mean IoU; n val 100)

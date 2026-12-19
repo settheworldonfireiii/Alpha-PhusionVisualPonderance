@@ -1,0 +1,6 @@
+z98 box version re-run with the best flip-free detector. Same questions (those every run answered).
+dataset          n   base  box old  box new   word   new vs base W/L p
+slake_other    254   93.7     91.3     91.7   90.6   5/10 0.197
+rad_vqa        239   72.8     64.0     73.2   71.5   14/13 0.847
+path_vqa      1867   80.2     79.3     80.0   80.6   92/96 0.770
+base = ClinFusion alone; box old = stage with YOLO26x-ft (flip) boxes; box new = best flip-free detector; word = BiomedParse masks. McNemar p.

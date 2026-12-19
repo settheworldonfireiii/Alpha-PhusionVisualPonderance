@@ -1,0 +1,13 @@
+Test 6 protocol on region-VQA datasets: ClinFusion alone (base) vs ClinFusion + AlphaCLIP stage (alpha), Medical-SAM3 untuned box-prompted masks. Accuracy % (n), Qwen3-14B judge (MediX protocol).
+mecovqa_region: all test questions 2637, with a mask 2637
+   base (all 2637)         7.1
+   base  (mask subset)        7.1   alpha  55.5   gained 1323 lost 47  McNemar p=1.97e-260
+   judge failures: base 0, alpha 0
+medreg_r2t: all test questions 2000, with a mask 2000
+   base (all 2000)         5.0
+   base  (mask subset)        5.0   alpha  36.1   gained 653 lost 31  McNemar p=5.04e-125
+   judge failures: base 0, alpha 0
+radgenome: all test questions 1997, with a mask 1997
+   base (all 1997)        42.2
+   base  (mask subset)       42.2   alpha  74.0   gained 671 lost 36  McNemar p=4.75e-126
+   judge failures: base 0, alpha 0

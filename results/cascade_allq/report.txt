@@ -1,0 +1,9 @@
+6 best cascade stages, ALL 700 SLAKE CT/MRI test questions answered by the stage (no ClinFusion-alone fallback; questions without a region get the null key only), no fine-tuning (user 13/12).
+ClinFusion alone 89.4
+stage                       cascade  stage on all  W/L vs ClinFusion        p   no-region Qs: stage / ClinFusion
+llm_t40_organ_s0               90.1          88.9              28/32     0.61         90.2 / 92.1 (n 509)
+llm_t50_organ_s2               90.0          89.1              24/26     0.78         90.8 / 92.0 (n 512)
+llm_t50_organ_s4               89.9          87.1              20/36    0.033         88.5 / 92.0 (n 512)
+rules_t50_organ_s0             89.7          88.0              25/35      0.2         89.5 / 92.0 (n 523)
+llm_t75_organ_s5               89.7          87.6              18/31    0.063         87.9 / 90.7 (n 547)
+rules_t25_organ_s1             89.6          87.7              23/35     0.12         89.5 / 92.0 (n 513)

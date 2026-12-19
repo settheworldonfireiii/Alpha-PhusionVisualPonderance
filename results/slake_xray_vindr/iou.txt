@@ -1,0 +1,4 @@
+conf>=0.05: 31 GT disease boxes; GT class predicted on the image 8/31; best IoU same class mean 0.110, any class mean 0.179, IoU>=0.5 same class 2/31; images with >=1 box 15/30
+conf>=0.10: 31 GT disease boxes; GT class predicted on the image 6/31; best IoU same class mean 0.094, any class mean 0.144, IoU>=0.5 same class 2/31; images with >=1 box 9/30
+conf>=0.25: 31 GT disease boxes; GT class predicted on the image 1/31; best IoU same class mean 0.026, any class mean 0.026, IoU>=0.5 same class 1/31; images with >=1 box 1/30
+conf>=0.40: 31 GT disease boxes; GT class predicted on the image 0/31; best IoU same class mean 0.000, any class mean 0.000, IoU>=0.5 same class 0/31; images with >=1 box 0/30

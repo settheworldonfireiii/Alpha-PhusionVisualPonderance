@@ -1,0 +1,5 @@
+1211 VinDr-CXR-VQA test questions (300 images, one radiologist box each, Medical-SAM3 box-only masks)
+run                        all    position       Where       Which        What    How_many    Is_there      Yes_No  base_wrong     n  failed
+base                27.7(1211)  14.2( 395)   5.4( 184)  21.8( 211)   7.6( 211)  12.5( 200)  63.4( 213)  53.6( 192)   0.0( 876)  1211       0
+vindr_alpha_vector  51.9(1211)  35.7( 395)  39.1( 184)  32.7( 211)  19.9( 211)  22.0( 200) 100.0( 213)  98.4( 192)  42.0( 876)  1211       0
+Columns: accuracy % (n). position = Where + Which (side). Is_there / Yes_No answers are ~all 'Yes' in this dataset. Judge: Qwen3-14B, MediX protocol, reference = dataset answer without <loc> tokens.
