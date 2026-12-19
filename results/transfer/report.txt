@@ -1,0 +1,32 @@
+Transfer of the 6 best cascade stages to VQA-RAD / PathVQA (user 13/12). Score per question = the stage's answer if it got >= 1 region, else ClinFusion alone (HF path). 'z98 set' = questions naming a term with a z98 box mask; 'all' = every test question. ft = fine-tuned on the dataset (init = the cascade stage, 130 steps): best of 3 seeds (mean in brackets). Judge Qwen3-14B (MediX).
+
+== rad_vqa: ClinFusion alone  z98 set 71.6 (n 243)  all 71.0 (n 451)
+stage                      src routed | z98 no-ft          z98 ft | all no-ft          all ft
+llm_t40_organ_s0             a    243 |      71.2     74.5 (71.2) |      70.7     72.5 (70.7)
+llm_t40_organ_s0             b     44 |      71.2     71.2 (70.4) |      70.7     71.0 (70.5)
+llm_t50_organ_s2             a    243 |      73.7     69.5 (65.7) |      72.1     69.8 (67.8)
+llm_t50_organ_s2             b     38 |      73.3     72.0 (71.3) |      71.6     71.0 (70.7)
+llm_t50_organ_s4             a    243 |      73.3     72.0 (68.3) |      71.8     71.2 (69.2)
+llm_t50_organ_s4             b     38 |      70.8     72.4 (71.6) |      70.3     71.4 (71.0)
+rules_t50_organ_s0           a    243 |      70.8     74.5 (70.1) |      70.5     72.5 (70.1)
+rules_t50_organ_s0           b     37 |      71.6     72.4 (72.2) |      71.2     71.4 (71.3)
+llm_t75_organ_s5             a    243 |      70.8     71.6 (65.3) |      70.5     71.0 (67.6)
+llm_t75_organ_s5             b     30 |      70.4     68.7 (68.2) |      70.3     69.6 (69.1)
+rules_t25_organ_s1           a    243 |      72.4     72.8 (70.5) |      71.4     71.6 (70.4)
+rules_t25_organ_s1           b     70 |      70.4     71.2 (70.6) |      70.7     70.3 (70.0)
+
+== path_vqa: ClinFusion alone  z98 set 80.0 (n 1867)  all 65.7 (n 6719)
+stage                      src routed | z98 no-ft          z98 ft | all no-ft          all ft
+llm_t40_organ_s0             a   1867 |      79.3     81.0 (80.0) |      65.5     65.9 (65.7)
+llm_t40_organ_s0             b    124 |      80.0     80.1 (80.0) |      65.7     65.7 (65.7)
+llm_t50_organ_s2             a   1867 |      78.0     81.5 (81.0) |      65.1     66.1 (66.0)
+llm_t50_organ_s2             b     69 |      80.1     80.1 (80.0) |      65.7     65.7 (65.7)
+llm_t50_organ_s4             a   1867 |      79.3     80.4 (80.4) |      65.5     65.8 (65.8)
+llm_t50_organ_s4             b     69 |      80.0     80.1 (80.0) |      65.7     65.7 (65.7)
+rules_t50_organ_s0           a   1867 |      77.9     81.6 (78.8) |      65.1     66.1 (65.3)
+rules_t50_organ_s0           b     80 |      80.0     80.0 (79.9) |      65.7     65.6 (65.6)
+llm_t75_organ_s5             a   1867 |      78.5     81.5 (79.8) |      65.3     66.1 (65.6)
+llm_t75_organ_s5             b     16 |      80.0     80.0 (80.0) |      65.7     65.7 (65.7)
+rules_t25_organ_s1           a   1867 |      78.7     81.1 (80.5) |      65.3     66.0 (65.8)
+rules_t25_organ_s1           b    293 |      79.8     79.9 (79.7) |      65.6     65.6 (65.5)
+

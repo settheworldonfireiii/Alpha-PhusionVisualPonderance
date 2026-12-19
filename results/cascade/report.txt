@@ -1,0 +1,54 @@
+DEIMv2 cascade, SLAKE CT/MRI test (700 questions). ClinFusion alone: 89.4. Cascade = stage answer when the question gets >= 1 region, else ClinFusion alone. Cap 8. Judge Qwen3-14B (MediX).
+config               routed   best seed      W/L        p   mean  seeds 0..5
+rules_t25_organ         187   89.6   s1    15/14     0.85   88.6  89.0 89.6 88.6 88.4 88.0 88.3
+rules_t25_all           621   89.0   s4    23/26     0.67   88.1  87.6 88.9 88.7 87.3 89.0 87.3
+rules_t40_organ         180   89.4   s3    13/13        1   88.7  89.0 88.9 87.7 89.4 89.3 88.0
+rules_t40_all           603   89.3   s4    20/21     0.88   88.0  87.9 88.7 85.1 88.6 89.3 88.1
+rules_t50_organ         177   89.7   s0    14/12     0.69   89.1  89.7 88.9 89.0 89.3 88.6 89.4
+rules_t50_all           603   87.9   s4    14/25    0.078   84.5  85.9 70.4 87.7 87.6 87.9 87.7
+rules_t75_organ         141   89.4   s0      7/7        1   89.2  89.4 89.1 89.1 89.0 89.1 89.4
+rules_t75_all           521   88.7   s0    14/19     0.38   85.5  88.7 88.4 83.4 83.6 87.0 82.1
+llm_t25_organ           196   89.0   s4     9/12     0.51   88.3  87.4 88.6 88.1 88.1 89.0 88.6
+llm_t25_all             623   88.9   s0    18/22     0.53   86.1  88.9 81.9 88.0 82.3 87.6 88.1
+llm_t40_organ           191   90.1   s0    15/10     0.32   89.0  90.1 88.3 88.6 89.6 88.0 89.3
+llm_t40_all             605   88.1   s0    17/26     0.17   85.9  88.1 87.3 82.3 82.7 87.4 87.6
+llm_t50_organ           188   90.0   s2     10/6     0.32   89.1  89.0 88.9 90.0 88.3 89.9 88.6
+llm_t50_all             605   88.7   s5    17/22     0.42   80.4  48.9 81.7 86.7 88.3 88.1 88.7
+llm_t75_organ           153   89.7   s5      6/4     0.53   88.7  88.9 89.1 87.3 88.4 89.0 89.7
+llm_t75_all             526   89.0   s5    13/16     0.58   87.7  87.4 87.4 86.7 87.4 88.1 89.0
+
+Kept weights tested as-is (not retrained): test6 = runs/alpha_vector; m97b = runs/m97b_v2_pred_all_s1
+  test6  rules_t25_organ      routed  187   88.9  W/L 16/20  p 0.5
+  test6  rules_t25_all        routed  621   88.6  W/L 23/29  p 0.41
+  test6  rules_t40_organ      routed  180   89.0  W/L 17/20  p 0.62
+  test6  rules_t40_all        routed  603   88.7  W/L 24/29  p 0.49
+  test6  rules_t50_organ      routed  177   89.0  W/L 16/19  p 0.61
+  test6  rules_t50_all        routed  603   88.7  W/L 24/29  p 0.49
+  test6  rules_t75_organ      routed  141   88.3  W/L 8/16  p 0.1
+  test6  rules_t75_all        routed  521   88.1  W/L 16/25  p 0.16
+  test6  llm_t25_organ        routed  196   88.6  W/L 15/21  p 0.32
+  test6  llm_t25_all          routed  623   88.7  W/L 24/29  p 0.49
+  test6  llm_t40_organ        routed  191   88.4  W/L 14/21  p 0.24
+  test6  llm_t40_all          routed  605   88.9  W/L 25/29  p 0.59
+  test6  llm_t50_organ        routed  188   88.4  W/L 13/20  p 0.22
+  test6  llm_t50_all          routed  605   88.9  W/L 25/29  p 0.59
+  test6  llm_t75_organ        routed  153   88.0  W/L 7/17  p 0.041
+  test6  llm_t75_all          routed  526   88.1  W/L 16/25  p 0.16
+  m97b   rules_t25_organ      routed  187   89.4  W/L 13/13  p 1
+  m97b   rules_t25_all        routed  621   88.7  W/L 17/22  p 0.42
+  m97b   rules_t40_organ      routed  180   89.7  W/L 13/11  p 0.68
+  m97b   rules_t40_all        routed  603   88.6  W/L 17/23  p 0.34
+  m97b   rules_t50_organ      routed  177   89.7  W/L 13/11  p 0.68
+  m97b   rules_t50_all        routed  603   88.6  W/L 17/23  p 0.34
+  m97b   rules_t75_organ      routed  141   89.7  W/L 9/7  p 0.62
+  m97b   rules_t75_all        routed  521   89.0  W/L 14/17  p 0.59
+  m97b   llm_t25_organ        routed  196   89.3  W/L 12/13  p 0.84
+  m97b   llm_t25_all          routed  623   88.9  W/L 17/21  p 0.52
+  m97b   llm_t40_organ        routed  191   89.6  W/L 12/11  p 0.83
+  m97b   llm_t40_all          routed  605   88.9  W/L 17/21  p 0.52
+  m97b   llm_t50_organ        routed  188   89.6  W/L 12/11  p 0.83
+  m97b   llm_t50_all          routed  605   88.9  W/L 17/21  p 0.52
+  m97b   llm_t75_organ        routed  153   89.4  W/L 7/7  p 1
+  m97b   llm_t75_all          routed  526   89.0  W/L 15/18  p 0.6
+
+Routing counts (test): {"rules_t25_organ_test": {"stage": 187, "clinfusion_alone": 513, "capped": 0}, "rules_t25_all_test": {"stage": 621, "clinfusion_alone": 79, "capped": 0}, "rules_t40_organ_test": {"stage": 180, "clinfusion_alone": 520, "capped": 0}, "rules_t40_all_test": {"stage": 603, "clinfusion_alone": 97, "capped": 0}, "rules_t50_organ_test": {"stage": 177, "clinfusion_alone": 523, "capped": 0}, "rules_t50_all_test": {"stage": 603, "clinfusion_alone": 97, "capped": 0}, "rules_t75_organ_test": {"stage": 141, "clinfusion_alone": 559, "capped": 0}, "rules_t75_all_test": {"stage": 521, "clinfusion_alone": 179, "capped": 0}, "llm_t25_organ_test": {"stage": 196, "clinfusion_alone": 504, "capped": 0}, "llm_t25_all_test": {"stage": 623, "clinfusion_alone": 77, "capped": 0}, "llm_t40_organ_test": {"stage": 191, "clinfusion_alone": 509, "capped": 0}, "llm_t40_all_test": {"stage": 605, "clinfusion_alone": 95, "capped": 0}, "llm_t50_organ_test": {"stage": 188, "clinfusion_alone": 512, "capped": 0}, "llm_t50_all_test": {"stage": 605, "clinfusion_alone": 95, "capped": 0}, "llm_t75_organ_test": {"stage": 153, "clinfusion_alone": 547, "capped": 0}, "llm_t75_all_test": {"stage": 526, "clinfusion_alone": 174, "capped": 0}}

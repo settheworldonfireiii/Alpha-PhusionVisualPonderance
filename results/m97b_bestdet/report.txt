@@ -1,0 +1,428 @@
+run_testsrc                        subset         all  closed   open     n | base all  closed   open
+m97b_v1_gt_all_s0_gt               all           87.9    91.0   85.7   522 |     89.7    93.2   87.0
+m97b_v1_gt_all_s0_gt               yolo_found    88.2    91.9   85.6   493 |     90.1    94.3   87.0
+m97b_v1_gt_all_s0_gt               yolo_none     82.8    76.9   87.5    29 |     82.8    76.9   87.5
+m97b_v1_gt_all_s0_mix              all           87.7    90.5   85.7   522 |     89.7    93.2   87.0
+m97b_v1_gt_all_s0_mix              yolo_found    88.0    91.4   85.6   493 |     90.1    94.3   87.0
+m97b_v1_gt_all_s0_mix              yolo_none     82.8    76.9   87.5    29 |     82.8    76.9   87.5
+m97b_v1_gt_all_s0_pred             all           87.7    90.5   85.7   522 |     89.7    93.2   87.0
+m97b_v1_gt_all_s0_pred             yolo_found    88.0    91.4   85.6   493 |     90.1    94.3   87.0
+m97b_v1_gt_all_s0_pred             yolo_none     82.8    76.9   87.5    29 |     82.8    76.9   87.5
+m97b_v1_gt_all_s1_gt               all           87.9    91.4   85.3   522 |     89.7    93.2   87.0
+m97b_v1_gt_all_s1_gt               yolo_found    88.4    92.3   85.6   493 |     90.1    94.3   87.0
+m97b_v1_gt_all_s1_gt               yolo_none     79.3    76.9   81.2    29 |     82.8    76.9   87.5
+m97b_v1_gt_all_s1_mix              all           87.9    91.4   85.3   522 |     89.7    93.2   87.0
+m97b_v1_gt_all_s1_mix              yolo_found    88.4    92.3   85.6   493 |     90.1    94.3   87.0
+m97b_v1_gt_all_s1_mix              yolo_none     79.3    76.9   81.2    29 |     82.8    76.9   87.5
+m97b_v1_gt_all_s1_pred             all           87.9    91.4   85.3   522 |     89.7    93.2   87.0
+m97b_v1_gt_all_s1_pred             yolo_found    88.4    92.3   85.6   493 |     90.1    94.3   87.0
+m97b_v1_gt_all_s1_pred             yolo_none     79.3    76.9   81.2    29 |     82.8    76.9   87.5
+m97b_v1_gt_all_s2_gt               all           84.5    90.5   80.0   522 |     89.7    93.2   87.0
+m97b_v1_gt_all_s2_gt               yolo_found    84.8    90.4   80.6   493 |     90.1    94.3   87.0
+m97b_v1_gt_all_s2_gt               yolo_none     79.3    92.3   68.8    29 |     82.8    76.9   87.5
+m97b_v1_gt_all_s2_mix              all           83.5    88.3   80.0   522 |     89.7    93.2   87.0
+m97b_v1_gt_all_s2_mix              yolo_found    83.6    88.0   80.3   493 |     90.1    94.3   87.0
+m97b_v1_gt_all_s2_mix              yolo_none     82.8    92.3   75.0    29 |     82.8    76.9   87.5
+m97b_v1_gt_all_s2_pred             all           82.8    87.8   79.0   522 |     89.7    93.2   87.0
+m97b_v1_gt_all_s2_pred             yolo_found    82.8    87.6   79.2   493 |     90.1    94.3   87.0
+m97b_v1_gt_all_s2_pred             yolo_none     82.8    92.3   75.0    29 |     82.8    76.9   87.5
+m97b_v1_gt_named_s0_gt             all           83.2    96.5   72.1   125 |     78.4    91.2   67.6
+m97b_v1_gt_named_s0_gt             yolo_found    82.2    96.0   72.1   118 |     77.1    90.0   67.6
+m97b_v1_gt_named_s0_gt             yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_gt_named_s0_mix            all           83.2    94.7   73.5   125 |     78.4    91.2   67.6
+m97b_v1_gt_named_s0_mix            yolo_found    82.2    94.0   73.5   118 |     77.1    90.0   67.6
+m97b_v1_gt_named_s0_mix            yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_gt_named_s0_pred           all           84.0    94.7   75.0   125 |     78.4    91.2   67.6
+m97b_v1_gt_named_s0_pred           yolo_found    83.1    94.0   75.0   118 |     77.1    90.0   67.6
+m97b_v1_gt_named_s0_pred           yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_gt_named_s1_gt             all           77.6    89.5   67.6   125 |     78.4    91.2   67.6
+m97b_v1_gt_named_s1_gt             yolo_found    76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v1_gt_named_s1_gt             yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_gt_named_s1_mix            all           77.6    89.5   67.6   125 |     78.4    91.2   67.6
+m97b_v1_gt_named_s1_mix            yolo_found    76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v1_gt_named_s1_mix            yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_gt_named_s1_pred           all           77.6    89.5   67.6   125 |     78.4    91.2   67.6
+m97b_v1_gt_named_s1_pred           yolo_found    76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v1_gt_named_s1_pred           yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_gt_named_s2_gt             all           78.4    87.7   70.6   125 |     78.4    91.2   67.6
+m97b_v1_gt_named_s2_gt             yolo_found    77.1    86.0   70.6   118 |     77.1    90.0   67.6
+m97b_v1_gt_named_s2_gt             yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_gt_named_s2_mix            all           79.2    87.7   72.1   125 |     78.4    91.2   67.6
+m97b_v1_gt_named_s2_mix            yolo_found    78.0    86.0   72.1   118 |     77.1    90.0   67.6
+m97b_v1_gt_named_s2_mix            yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_gt_named_s2_pred           all           79.2    87.7   72.1   125 |     78.4    91.2   67.6
+m97b_v1_gt_named_s2_pred           yolo_found    78.0    86.0   72.1   118 |     77.1    90.0   67.6
+m97b_v1_gt_named_s2_pred           yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_mix_all_s0_gt              all           86.8    90.5   84.0   522 |     89.7    93.2   87.0
+m97b_v1_mix_all_s0_gt              yolo_found    87.2    90.9   84.5   493 |     90.1    94.3   87.0
+m97b_v1_mix_all_s0_gt              yolo_none     79.3    84.6   75.0    29 |     82.8    76.9   87.5
+m97b_v1_mix_all_s0_mix             all           87.0    90.5   84.3   522 |     89.7    93.2   87.0
+m97b_v1_mix_all_s0_mix             yolo_found    87.4    90.9   84.9   493 |     90.1    94.3   87.0
+m97b_v1_mix_all_s0_mix             yolo_none     79.3    84.6   75.0    29 |     82.8    76.9   87.5
+m97b_v1_mix_all_s0_pred            all           87.2    90.5   84.7   522 |     89.7    93.2   87.0
+m97b_v1_mix_all_s0_pred            yolo_found    87.6    90.9   85.2   493 |     90.1    94.3   87.0
+m97b_v1_mix_all_s0_pred            yolo_none     79.3    84.6   75.0    29 |     82.8    76.9   87.5
+m97b_v1_mix_all_s1_gt              all           87.5    91.0   85.0   522 |     89.7    93.2   87.0
+m97b_v1_mix_all_s1_gt              yolo_found    87.8    90.9   85.6   493 |     90.1    94.3   87.0
+m97b_v1_mix_all_s1_gt              yolo_none     82.8    92.3   75.0    29 |     82.8    76.9   87.5
+m97b_v1_mix_all_s1_mix             all           87.5    91.0   85.0   522 |     89.7    93.2   87.0
+m97b_v1_mix_all_s1_mix             yolo_found    87.8    90.9   85.6   493 |     90.1    94.3   87.0
+m97b_v1_mix_all_s1_mix             yolo_none     82.8    92.3   75.0    29 |     82.8    76.9   87.5
+m97b_v1_mix_all_s1_pred            all           87.4    91.0   84.7   522 |     89.7    93.2   87.0
+m97b_v1_mix_all_s1_pred            yolo_found    87.6    90.9   85.2   493 |     90.1    94.3   87.0
+m97b_v1_mix_all_s1_pred            yolo_none     82.8    92.3   75.0    29 |     82.8    76.9   87.5
+m97b_v1_mix_all_s2_gt              all           88.7    94.6   84.3   522 |     89.7    93.2   87.0
+m97b_v1_mix_all_s2_gt              yolo_found    89.0    95.2   84.5   493 |     90.1    94.3   87.0
+m97b_v1_mix_all_s2_gt              yolo_none     82.8    84.6   81.2    29 |     82.8    76.9   87.5
+m97b_v1_mix_all_s2_mix             all           88.7    94.1   84.7   522 |     89.7    93.2   87.0
+m97b_v1_mix_all_s2_mix             yolo_found    89.0    94.7   84.9   493 |     90.1    94.3   87.0
+m97b_v1_mix_all_s2_mix             yolo_none     82.8    84.6   81.2    29 |     82.8    76.9   87.5
+m97b_v1_mix_all_s2_pred            all           88.3    94.1   84.0   522 |     89.7    93.2   87.0
+m97b_v1_mix_all_s2_pred            yolo_found    88.6    94.7   84.2   493 |     90.1    94.3   87.0
+m97b_v1_mix_all_s2_pred            yolo_none     82.8    84.6   81.2    29 |     82.8    76.9   87.5
+m97b_v1_mix_named_s0_gt            all           76.8    91.2   64.7   125 |     78.4    91.2   67.6
+m97b_v1_mix_named_s0_gt            yolo_found    75.4    90.0   64.7   118 |     77.1    90.0   67.6
+m97b_v1_mix_named_s0_gt            yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_mix_named_s0_mix           all           76.8    91.2   64.7   125 |     78.4    91.2   67.6
+m97b_v1_mix_named_s0_mix           yolo_found    75.4    90.0   64.7   118 |     77.1    90.0   67.6
+m97b_v1_mix_named_s0_mix           yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_mix_named_s0_pred          all           76.8    91.2   64.7   125 |     78.4    91.2   67.6
+m97b_v1_mix_named_s0_pred          yolo_found    75.4    90.0   64.7   118 |     77.1    90.0   67.6
+m97b_v1_mix_named_s0_pred          yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_mix_named_s1_gt            all           76.8    87.7   67.6   125 |     78.4    91.2   67.6
+m97b_v1_mix_named_s1_gt            yolo_found    75.4    86.0   67.6   118 |     77.1    90.0   67.6
+m97b_v1_mix_named_s1_gt            yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_mix_named_s1_mix           all           76.8    89.5   66.2   125 |     78.4    91.2   67.6
+m97b_v1_mix_named_s1_mix           yolo_found    75.4    88.0   66.2   118 |     77.1    90.0   67.6
+m97b_v1_mix_named_s1_mix           yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_mix_named_s1_pred          all           75.2    89.5   63.2   125 |     78.4    91.2   67.6
+m97b_v1_mix_named_s1_pred          yolo_found    73.7    88.0   63.2   118 |     77.1    90.0   67.6
+m97b_v1_mix_named_s1_pred          yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_mix_named_s2_gt            all           76.0    87.7   66.2   125 |     78.4    91.2   67.6
+m97b_v1_mix_named_s2_gt            yolo_found    74.6    86.0   66.2   118 |     77.1    90.0   67.6
+m97b_v1_mix_named_s2_gt            yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_mix_named_s2_mix           all           76.0    87.7   66.2   125 |     78.4    91.2   67.6
+m97b_v1_mix_named_s2_mix           yolo_found    74.6    86.0   66.2   118 |     77.1    90.0   67.6
+m97b_v1_mix_named_s2_mix           yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_mix_named_s2_pred          all           76.0    87.7   66.2   125 |     78.4    91.2   67.6
+m97b_v1_mix_named_s2_pred          yolo_found    74.6    86.0   66.2   118 |     77.1    90.0   67.6
+m97b_v1_mix_named_s2_pred          yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_pred_all_s0_gt             all           87.5    91.9   84.3   522 |     89.7    93.2   87.0
+m97b_v1_pred_all_s0_gt             yolo_found    87.8    92.3   84.5   493 |     90.1    94.3   87.0
+m97b_v1_pred_all_s0_gt             yolo_none     82.8    84.6   81.2    29 |     82.8    76.9   87.5
+m97b_v1_pred_all_s0_mix            all           87.7    91.9   84.7   522 |     89.7    93.2   87.0
+m97b_v1_pred_all_s0_mix            yolo_found    88.0    92.3   84.9   493 |     90.1    94.3   87.0
+m97b_v1_pred_all_s0_mix            yolo_none     82.8    84.6   81.2    29 |     82.8    76.9   87.5
+m97b_v1_pred_all_s0_pred           all           87.9    91.9   85.0   522 |     89.7    93.2   87.0
+m97b_v1_pred_all_s0_pred           yolo_found    88.2    92.3   85.2   493 |     90.1    94.3   87.0
+m97b_v1_pred_all_s0_pred           yolo_none     82.8    84.6   81.2    29 |     82.8    76.9   87.5
+m97b_v1_pred_all_s1_gt             all           87.5    91.0   85.0   522 |     89.7    93.2   87.0
+m97b_v1_pred_all_s1_gt             yolo_found    88.0    90.9   85.9   493 |     90.1    94.3   87.0
+m97b_v1_pred_all_s1_gt             yolo_none     79.3    92.3   68.8    29 |     82.8    76.9   87.5
+m97b_v1_pred_all_s1_mix            all           87.4    91.0   84.7   522 |     89.7    93.2   87.0
+m97b_v1_pred_all_s1_mix            yolo_found    87.8    90.9   85.6   493 |     90.1    94.3   87.0
+m97b_v1_pred_all_s1_mix            yolo_none     79.3    92.3   68.8    29 |     82.8    76.9   87.5
+m97b_v1_pred_all_s1_pred           all           87.4    91.0   84.7   522 |     89.7    93.2   87.0
+m97b_v1_pred_all_s1_pred           yolo_found    87.8    90.9   85.6   493 |     90.1    94.3   87.0
+m97b_v1_pred_all_s1_pred           yolo_none     79.3    92.3   68.8    29 |     82.8    76.9   87.5
+m97b_v1_pred_all_s2_gt             all           87.0    91.0   84.0   522 |     89.7    93.2   87.0
+m97b_v1_pred_all_s2_gt             yolo_found    87.2    91.4   84.2   493 |     90.1    94.3   87.0
+m97b_v1_pred_all_s2_gt             yolo_none     82.8    84.6   81.2    29 |     82.8    76.9   87.5
+m97b_v1_pred_all_s2_mix            all           87.0    91.0   84.0   522 |     89.7    93.2   87.0
+m97b_v1_pred_all_s2_mix            yolo_found    87.2    91.4   84.2   493 |     90.1    94.3   87.0
+m97b_v1_pred_all_s2_mix            yolo_none     82.8    84.6   81.2    29 |     82.8    76.9   87.5
+m97b_v1_pred_all_s2_pred           all           87.0    91.4   83.7   522 |     89.7    93.2   87.0
+m97b_v1_pred_all_s2_pred           yolo_found    87.2    91.9   83.8   493 |     90.1    94.3   87.0
+m97b_v1_pred_all_s2_pred           yolo_none     82.8    84.6   81.2    29 |     82.8    76.9   87.5
+m97b_v1_pred_named_s0_gt           all           79.2    87.7   72.1   125 |     78.4    91.2   67.6
+m97b_v1_pred_named_s0_gt           yolo_found    78.0    86.0   72.1   118 |     77.1    90.0   67.6
+m97b_v1_pred_named_s0_gt           yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_pred_named_s0_mix          all           79.2    87.7   72.1   125 |     78.4    91.2   67.6
+m97b_v1_pred_named_s0_mix          yolo_found    78.0    86.0   72.1   118 |     77.1    90.0   67.6
+m97b_v1_pred_named_s0_mix          yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_pred_named_s0_pred         all           79.2    87.7   72.1   125 |     78.4    91.2   67.6
+m97b_v1_pred_named_s0_pred         yolo_found    78.0    86.0   72.1   118 |     77.1    90.0   67.6
+m97b_v1_pred_named_s0_pred         yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_pred_named_s1_gt           all           74.4    82.5   67.6   125 |     78.4    91.2   67.6
+m97b_v1_pred_named_s1_gt           yolo_found    72.9    80.0   67.6   118 |     77.1    90.0   67.6
+m97b_v1_pred_named_s1_gt           yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_pred_named_s1_mix          all           75.2    82.5   69.1   125 |     78.4    91.2   67.6
+m97b_v1_pred_named_s1_mix          yolo_found    73.7    80.0   69.1   118 |     77.1    90.0   67.6
+m97b_v1_pred_named_s1_mix          yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_pred_named_s1_pred         all           75.2    82.5   69.1   125 |     78.4    91.2   67.6
+m97b_v1_pred_named_s1_pred         yolo_found    73.7    80.0   69.1   118 |     77.1    90.0   67.6
+m97b_v1_pred_named_s1_pred         yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_pred_named_s2_gt           all           80.8    91.2   72.1   125 |     78.4    91.2   67.6
+m97b_v1_pred_named_s2_gt           yolo_found    79.7    90.0   72.1   118 |     77.1    90.0   67.6
+m97b_v1_pred_named_s2_gt           yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_pred_named_s2_mix          all           80.8    91.2   72.1   125 |     78.4    91.2   67.6
+m97b_v1_pred_named_s2_mix          yolo_found    79.7    90.0   72.1   118 |     77.1    90.0   67.6
+m97b_v1_pred_named_s2_mix          yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v1_pred_named_s2_pred         all           80.8    91.2   72.1   125 |     78.4    91.2   67.6
+m97b_v1_pred_named_s2_pred         yolo_found    79.7    90.0   72.1   118 |     77.1    90.0   67.6
+m97b_v1_pred_named_s2_pred         yolo_none    100.0   100.0     -      7 |    100.0   100.0     - 
+m97b_v2_gt_all_s0_gt               all           87.6    92.3   84.2   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s0_gt               yolo_found    87.6    92.3   84.2   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s0_gt               yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_all_s0_mix              all           87.4    91.9   84.2   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s0_mix              yolo_found    87.4    91.9   84.2   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s0_mix              yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_all_s0_pred             all           87.4    91.9   84.2   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s0_pred             yolo_found    87.4    91.9   84.2   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s0_pred             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_all_s1_gt               all           89.2    93.8   85.9   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s1_gt               yolo_found    89.2    93.8   85.9   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s1_gt               yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_all_s1_mix              all           89.2    93.8   85.9   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s1_mix              yolo_found    89.2    93.8   85.9   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s1_mix              yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_all_s1_pred             all           89.2    93.8   85.9   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s1_pred             yolo_found    89.2    93.8   85.9   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s1_pred             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_all_s2_gt               all           80.9    87.6   76.1   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s2_gt               yolo_found    80.9    87.6   76.1   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s2_gt               yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_all_s2_mix              all           80.9    87.6   76.1   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s2_mix              yolo_found    80.9    87.6   76.1   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s2_mix              yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_all_s2_pred             all           81.3    88.0   76.4   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s2_pred             yolo_found    81.3    88.0   76.4   493 |     90.1    94.3   87.0
+m97b_v2_gt_all_s2_pred             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_named_s0_gt             all           77.1    86.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s0_gt             yolo_found    77.1    86.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s0_gt             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_named_s0_mix            all           77.1    86.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s0_mix            yolo_found    77.1    86.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s0_mix            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_named_s0_pred           all           77.1    86.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s0_pred           yolo_found    77.1    86.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s0_pred           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_named_s1_gt             all           78.8    88.0   72.1   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s1_gt             yolo_found    78.8    88.0   72.1   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s1_gt             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_named_s1_mix            all           78.8    88.0   72.1   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s1_mix            yolo_found    78.8    88.0   72.1   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s1_mix            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_named_s1_pred           all           78.8    88.0   72.1   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s1_pred           yolo_found    78.8    88.0   72.1   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s1_pred           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_named_s2_gt             all           76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s2_gt             yolo_found    76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s2_gt             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_named_s2_mix            all           76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s2_mix            yolo_found    76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s2_mix            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_gt_named_s2_pred           all           76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s2_pred           yolo_found    76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_gt_named_s2_pred           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_all_s0_gt              all           88.0    92.3   84.9   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s0_gt              yolo_found    88.0    92.3   84.9   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s0_gt              yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_all_s0_mix             all           88.2    92.8   84.9   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s0_mix             yolo_found    88.2    92.8   84.9   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s0_mix             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_all_s0_pred            all           88.2    92.8   84.9   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s0_pred            yolo_found    88.2    92.8   84.9   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s0_pred            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_all_s1_gt              all           88.8    93.8   85.2   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s1_gt              yolo_found    88.8    93.8   85.2   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s1_gt              yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_all_s1_mix             all           88.8    93.8   85.2   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s1_mix             yolo_found    88.8    93.8   85.2   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s1_mix             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_all_s1_pred            all           88.4    93.8   84.5   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s1_pred            yolo_found    88.4    93.8   84.5   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s1_pred            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_all_s2_gt              all           86.8    91.9   83.1   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s2_gt              yolo_found    86.8    91.9   83.1   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s2_gt              yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_all_s2_mix             all           86.4    91.4   82.7   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s2_mix             yolo_found    86.4    91.4   82.7   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s2_mix             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_all_s2_pred            all           86.2    90.9   82.7   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s2_pred            yolo_found    86.2    90.9   82.7   493 |     90.1    94.3   87.0
+m97b_v2_mix_all_s2_pred            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_named_s0_gt            all           78.0    88.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s0_gt            yolo_found    78.0    88.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s0_gt            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_named_s0_mix           all           78.0    88.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s0_mix           yolo_found    78.0    88.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s0_mix           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_named_s0_pred          all           78.0    88.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s0_pred          yolo_found    78.0    88.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s0_pred          yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_named_s1_gt            all           64.4    72.0   58.8   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s1_gt            yolo_found    64.4    72.0   58.8   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s1_gt            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_named_s1_mix           all           65.3    74.0   58.8   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s1_mix           yolo_found    65.3    74.0   58.8   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s1_mix           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_named_s1_pred          all           65.3    72.0   60.3   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s1_pred          yolo_found    65.3    72.0   60.3   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s1_pred          yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_named_s2_gt            all           76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s2_gt            yolo_found    76.3    88.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s2_gt            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_named_s2_mix           all           77.1    88.0   69.1   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s2_mix           yolo_found    77.1    88.0   69.1   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s2_mix           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_mix_named_s2_pred          all           77.1    88.0   69.1   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s2_pred          yolo_found    77.1    88.0   69.1   118 |     77.1    90.0   67.6
+m97b_v2_mix_named_s2_pred          yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_all_s0_gt             all           86.2    90.4   83.1   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s0_gt             yolo_found    86.2    90.4   83.1   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s0_gt             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_all_s0_mix            all           86.2    90.4   83.1   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s0_mix            yolo_found    86.2    90.4   83.1   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s0_mix            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_all_s0_pred           all           86.4    90.4   83.5   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s0_pred           yolo_found    86.4    90.4   83.5   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s0_pred           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_all_s1_gt             all           88.6    91.9   86.3   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s1_gt             yolo_found    88.6    91.9   86.3   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s1_gt             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_all_s1_mix            all           88.2    91.9   85.6   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s1_mix            yolo_found    88.2    91.9   85.6   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s1_mix            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_all_s1_pred           all           88.2    91.9   85.6   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s1_pred           yolo_found    88.2    91.9   85.6   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s1_pred           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_all_s2_gt             all           66.7    76.6   59.5   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s2_gt             yolo_found    66.7    76.6   59.5   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s2_gt             yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_all_s2_mix            all           66.5    76.1   59.5   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s2_mix            yolo_found    66.5    76.1   59.5   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s2_mix            yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_all_s2_pred           all           66.5    75.1   60.2   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s2_pred           yolo_found    66.5    75.1   60.2   493 |     90.1    94.3   87.0
+m97b_v2_pred_all_s2_pred           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_named_s0_gt           all           76.3    90.0   66.2   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s0_gt           yolo_found    76.3    90.0   66.2   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s0_gt           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_named_s0_mix          all           77.1    90.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s0_mix          yolo_found    77.1    90.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s0_mix          yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_named_s0_pred         all           77.1    90.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s0_pred         yolo_found    77.1    90.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s0_pred         yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_named_s1_gt           all           75.4    86.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s1_gt           yolo_found    75.4    86.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s1_gt           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_named_s1_mix          all           75.4    86.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s1_mix          yolo_found    75.4    86.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s1_mix          yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_named_s1_pred         all           75.4    86.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s1_pred         yolo_found    75.4    86.0   67.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s1_pred         yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_named_s2_gt           all           76.3    86.0   69.1   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s2_gt           yolo_found    76.3    86.0   69.1   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s2_gt           yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_named_s2_mix          all           77.1    86.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s2_mix          yolo_found    77.1    86.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s2_mix          yolo_none       -       -      -      0 |       -       -      - 
+m97b_v2_pred_named_s2_pred         all           78.0    88.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s2_pred         yolo_found    78.0    88.0   70.6   118 |     77.1    90.0   67.6
+m97b_v2_pred_named_s2_pred         yolo_none       -       -      -      0 |       -       -      - 
+
+Mean +- sd over seeds (n seeds):
+config_testsrc                 subset                 all         closed           open
+m97b_v1_gt_all_gt              all          86.8 +-  2.0 (3)  91.0 +-  0.5 (3)  83.7 +-  3.2 (3)
+m97b_v1_gt_all_gt              yolo_found   87.2 +-  2.1 (3)  91.5 +-  1.0 (3)  83.9 +-  2.8 (3)
+m97b_v1_gt_all_gt              yolo_none    80.5 +-  2.0 (3)  82.1 +-  8.9 (3)  79.2 +-  9.5 (3)
+m97b_v1_gt_all_mix             all          86.4 +-  2.5 (3)  90.1 +-  1.6 (3)  83.7 +-  3.2 (3)
+m97b_v1_gt_all_mix             yolo_found   86.7 +-  2.7 (3)  90.6 +-  2.3 (3)  83.8 +-  3.0 (3)
+m97b_v1_gt_all_mix             yolo_none    81.6 +-  2.0 (3)  82.1 +-  8.9 (3)  81.2 +-  6.2 (3)
+m97b_v1_gt_all_pred            all          86.1 +-  2.9 (3)  89.9 +-  1.9 (3)  83.3 +-  3.8 (3)
+m97b_v1_gt_all_pred            yolo_found   86.4 +-  3.2 (3)  90.4 +-  2.5 (3)  83.5 +-  3.7 (3)
+m97b_v1_gt_all_pred            yolo_none    81.6 +-  2.0 (3)  82.1 +-  8.9 (3)  81.2 +-  6.2 (3)
+m97b_v1_gt_named_gt            all          79.7 +-  3.0 (3)  91.2 +-  4.6 (3)  70.1 +-  2.2 (3)
+m97b_v1_gt_named_gt            yolo_found   78.5 +-  3.2 (3)  90.0 +-  5.3 (3)  70.1 +-  2.2 (3)
+m97b_v1_gt_named_gt            yolo_none   100.0 +-  0.0 (3) 100.0 +-  0.0 (3)              -
+m97b_v1_gt_named_mix           all          80.0 +-  2.9 (3)  90.6 +-  3.7 (3)  71.1 +-  3.1 (3)
+m97b_v1_gt_named_mix           yolo_found   78.8 +-  3.1 (3)  89.3 +-  4.2 (3)  71.1 +-  3.1 (3)
+m97b_v1_gt_named_mix           yolo_none   100.0 +-  0.0 (3) 100.0 +-  0.0 (3)              -
+m97b_v1_gt_named_pred          all          80.3 +-  3.3 (3)  90.6 +-  3.7 (3)  71.6 +-  3.7 (3)
+m97b_v1_gt_named_pred          yolo_found   79.1 +-  3.5 (3)  89.3 +-  4.2 (3)  71.6 +-  3.7 (3)
+m97b_v1_gt_named_pred          yolo_none   100.0 +-  0.0 (3) 100.0 +-  0.0 (3)              -
+m97b_v1_mix_all_gt             all          87.7 +-  1.0 (3)  92.0 +-  2.2 (3)  84.4 +-  0.5 (3)
+m97b_v1_mix_all_gt             yolo_found   88.0 +-  0.9 (3)  92.3 +-  2.5 (3)  84.9 +-  0.6 (3)
+m97b_v1_mix_all_gt             yolo_none    81.6 +-  2.0 (3)  87.2 +-  4.4 (3)  77.1 +-  3.6 (3)
+m97b_v1_mix_all_mix            all          87.7 +-  0.9 (3)  91.9 +-  2.0 (3)  84.7 +-  0.3 (3)
+m97b_v1_mix_all_mix            yolo_found   88.1 +-  0.8 (3)  92.2 +-  2.2 (3)  85.1 +-  0.4 (3)
+m97b_v1_mix_all_mix            yolo_none    81.6 +-  2.0 (3)  87.2 +-  4.4 (3)  77.1 +-  3.6 (3)
+m97b_v1_mix_all_pred           all          87.6 +-  0.6 (3)  91.9 +-  2.0 (3)  84.4 +-  0.4 (3)
+m97b_v1_mix_all_pred           yolo_found   88.0 +-  0.6 (3)  92.2 +-  2.2 (3)  84.9 +-  0.6 (3)
+m97b_v1_mix_all_pred           yolo_none    81.6 +-  2.0 (3)  87.2 +-  4.4 (3)  77.1 +-  3.6 (3)
+m97b_v1_mix_named_gt           all          76.5 +-  0.5 (3)  88.9 +-  2.0 (3)  66.2 +-  1.5 (3)
+m97b_v1_mix_named_gt           yolo_found   75.1 +-  0.5 (3)  87.3 +-  2.3 (3)  66.2 +-  1.5 (3)
+m97b_v1_mix_named_gt           yolo_none   100.0 +-  0.0 (3) 100.0 +-  0.0 (3)              -
+m97b_v1_mix_named_mix          all          76.5 +-  0.5 (3)  89.5 +-  1.8 (3)  65.7 +-  0.8 (3)
+m97b_v1_mix_named_mix          yolo_found   75.1 +-  0.5 (3)  88.0 +-  2.0 (3)  65.7 +-  0.8 (3)
+m97b_v1_mix_named_mix          yolo_none   100.0 +-  0.0 (3) 100.0 +-  0.0 (3)              -
+m97b_v1_mix_named_pred         all          76.0 +-  0.8 (3)  89.5 +-  1.8 (3)  64.7 +-  1.5 (3)
+m97b_v1_mix_named_pred         yolo_found   74.6 +-  0.8 (3)  88.0 +-  2.0 (3)  64.7 +-  1.5 (3)
+m97b_v1_mix_named_pred         yolo_none   100.0 +-  0.0 (3) 100.0 +-  0.0 (3)              -
+m97b_v1_pred_all_gt            all          87.4 +-  0.3 (3)  91.3 +-  0.5 (3)  84.4 +-  0.5 (3)
+m97b_v1_pred_all_gt            yolo_found   87.7 +-  0.4 (3)  91.5 +-  0.7 (3)  84.9 +-  0.9 (3)
+m97b_v1_pred_all_gt            yolo_none    81.6 +-  2.0 (3)  87.2 +-  4.4 (3)  77.1 +-  7.2 (3)
+m97b_v1_pred_all_mix           all          87.4 +-  0.4 (3)  91.3 +-  0.5 (3)  84.4 +-  0.4 (3)
+m97b_v1_pred_all_mix           yolo_found   87.7 +-  0.4 (3)  91.5 +-  0.7 (3)  84.9 +-  0.7 (3)
+m97b_v1_pred_all_mix           yolo_none    81.6 +-  2.0 (3)  87.2 +-  4.4 (3)  77.1 +-  7.2 (3)
+m97b_v1_pred_all_pred          all          87.4 +-  0.5 (3)  91.4 +-  0.5 (3)  84.4 +-  0.7 (3)
+m97b_v1_pred_all_pred          yolo_found   87.8 +-  0.5 (3)  91.7 +-  0.7 (3)  84.9 +-  0.9 (3)
+m97b_v1_pred_all_pred          yolo_none    81.6 +-  2.0 (3)  87.2 +-  4.4 (3)  77.1 +-  7.2 (3)
+m97b_v1_pred_named_gt          all          78.1 +-  3.3 (3)  87.1 +-  4.4 (3)  70.6 +-  2.5 (3)
+m97b_v1_pred_named_gt          yolo_found   76.8 +-  3.5 (3)  85.3 +-  5.0 (3)  70.6 +-  2.5 (3)
+m97b_v1_pred_named_gt          yolo_none   100.0 +-  0.0 (3) 100.0 +-  0.0 (3)              -
+m97b_v1_pred_named_mix         all          78.4 +-  2.9 (3)  87.1 +-  4.4 (3)  71.1 +-  1.7 (3)
+m97b_v1_pred_named_mix         yolo_found   77.1 +-  3.1 (3)  85.3 +-  5.0 (3)  71.1 +-  1.7 (3)
+m97b_v1_pred_named_mix         yolo_none   100.0 +-  0.0 (3) 100.0 +-  0.0 (3)              -
+m97b_v1_pred_named_pred        all          78.4 +-  2.9 (3)  87.1 +-  4.4 (3)  71.1 +-  1.7 (3)
+m97b_v1_pred_named_pred        yolo_found   77.1 +-  3.1 (3)  85.3 +-  5.0 (3)  71.1 +-  1.7 (3)
+m97b_v1_pred_named_pred        yolo_none   100.0 +-  0.0 (3) 100.0 +-  0.0 (3)              -
+m97b_v2_gt_all_gt              all          85.9 +-  4.4 (3)  91.2 +-  3.3 (3)  82.0 +-  5.3 (3)
+m97b_v2_gt_all_gt              yolo_found   85.9 +-  4.4 (3)  91.2 +-  3.3 (3)  82.0 +-  5.3 (3)
+m97b_v2_gt_all_mix             all          85.9 +-  4.4 (3)  91.1 +-  3.2 (3)  82.0 +-  5.3 (3)
+m97b_v2_gt_all_mix             yolo_found   85.9 +-  4.4 (3)  91.1 +-  3.2 (3)  82.0 +-  5.3 (3)
+m97b_v2_gt_all_pred            all          86.0 +-  4.1 (3)  91.2 +-  2.9 (3)  82.2 +-  5.1 (3)
+m97b_v2_gt_all_pred            yolo_found   86.0 +-  4.1 (3)  91.2 +-  2.9 (3)  82.2 +-  5.1 (3)
+m97b_v2_gt_named_gt            all          77.4 +-  1.3 (3)  87.3 +-  1.2 (3)  70.1 +-  2.2 (3)
+m97b_v2_gt_named_gt            yolo_found   77.4 +-  1.3 (3)  87.3 +-  1.2 (3)  70.1 +-  2.2 (3)
+m97b_v2_gt_named_mix           all          77.4 +-  1.3 (3)  87.3 +-  1.2 (3)  70.1 +-  2.2 (3)
+m97b_v2_gt_named_mix           yolo_found   77.4 +-  1.3 (3)  87.3 +-  1.2 (3)  70.1 +-  2.2 (3)
+m97b_v2_gt_named_pred          all          77.4 +-  1.3 (3)  87.3 +-  1.2 (3)  70.1 +-  2.2 (3)
+m97b_v2_gt_named_pred          yolo_found   77.4 +-  1.3 (3)  87.3 +-  1.2 (3)  70.1 +-  2.2 (3)
+m97b_v2_mix_all_gt             all          87.9 +-  1.0 (3)  92.7 +-  1.0 (3)  84.4 +-  1.1 (3)
+m97b_v2_mix_all_gt             yolo_found   87.9 +-  1.0 (3)  92.7 +-  1.0 (3)  84.4 +-  1.1 (3)
+m97b_v2_mix_all_mix            all          87.8 +-  1.3 (3)  92.7 +-  1.2 (3)  84.3 +-  1.3 (3)
+m97b_v2_mix_all_mix            yolo_found   87.8 +-  1.3 (3)  92.7 +-  1.2 (3)  84.3 +-  1.3 (3)
+m97b_v2_mix_all_pred           all          87.6 +-  1.2 (3)  92.5 +-  1.5 (3)  84.0 +-  1.1 (3)
+m97b_v2_mix_all_pred           yolo_found   87.6 +-  1.2 (3)  92.5 +-  1.5 (3)  84.0 +-  1.1 (3)
+m97b_v2_mix_named_gt           all          72.9 +-  7.4 (3)  82.7 +-  9.2 (3)  65.7 +-  6.1 (3)
+m97b_v2_mix_named_gt           yolo_found   72.9 +-  7.4 (3)  82.7 +-  9.2 (3)  65.7 +-  6.1 (3)
+m97b_v2_mix_named_mix          all          73.4 +-  7.1 (3)  83.3 +-  8.1 (3)  66.2 +-  6.4 (3)
+m97b_v2_mix_named_mix          yolo_found   73.4 +-  7.1 (3)  83.3 +-  8.1 (3)  66.2 +-  6.4 (3)
+m97b_v2_mix_named_pred         all          73.4 +-  7.1 (3)  82.7 +-  9.2 (3)  66.7 +-  5.6 (3)
+m97b_v2_mix_named_pred         yolo_found   73.4 +-  7.1 (3)  82.7 +-  9.2 (3)  66.7 +-  5.6 (3)
+m97b_v2_pred_all_gt            all          80.5 +- 12.0 (3)  86.3 +-  8.5 (3)  76.3 +- 14.6 (3)
+m97b_v2_pred_all_gt            yolo_found   80.5 +- 12.0 (3)  86.3 +-  8.5 (3)  76.3 +- 14.6 (3)
+m97b_v2_pred_all_mix           all          80.3 +- 12.0 (3)  86.1 +-  8.7 (3)  76.1 +- 14.4 (3)
+m97b_v2_pred_all_mix           yolo_found   80.3 +- 12.0 (3)  86.1 +-  8.7 (3)  76.1 +- 14.4 (3)
+m97b_v2_pred_all_pred          all          80.4 +- 12.0 (3)  85.8 +-  9.3 (3)  76.4 +- 14.1 (3)
+m97b_v2_pred_all_pred          yolo_found   80.4 +- 12.0 (3)  85.8 +-  9.3 (3)  76.4 +- 14.1 (3)
+m97b_v2_pred_named_gt          all          76.0 +-  0.5 (3)  87.3 +-  2.3 (3)  67.6 +-  1.5 (3)
+m97b_v2_pred_named_gt          yolo_found   76.0 +-  0.5 (3)  87.3 +-  2.3 (3)  67.6 +-  1.5 (3)
+m97b_v2_pred_named_mix         all          76.6 +-  1.0 (3)  87.3 +-  2.3 (3)  68.6 +-  1.7 (3)
+m97b_v2_pred_named_mix         yolo_found   76.6 +-  1.0 (3)  87.3 +-  2.3 (3)  68.6 +-  1.7 (3)
+m97b_v2_pred_named_pred        all          76.8 +-  1.3 (3)  88.0 +-  2.0 (3)  68.6 +-  1.7 (3)
+m97b_v2_pred_named_pred        yolo_found   76.8 +-  1.3 (3)  88.0 +-  2.0 (3)  68.6 +-  1.7 (3)
+
+Counts (kept / excluded questions per variant x regions x split):
+  v1_all_train       {'kept': 2697, 'excluded': 799, 'yolo_found': 2391, 'has_gt': 2346}
+  v1_all_test        {'kept': 522, 'excluded': 178, 'yolo_found': 493, 'has_gt': 467}
+  v1_named_train     {'kept': 693, 'excluded': 2803, 'yolo_found': 631, 'has_gt': 642}
+  v1_named_test      {'kept': 125, 'excluded': 575, 'yolo_found': 118, 'has_gt': 114}
+  v2_all_train       {'kept': 2410, 'excluded': 1086, 'yolo_found': 2410, 'has_gt': 2365}
+  v2_all_test        {'kept': 493, 'excluded': 207, 'yolo_found': 493, 'has_gt': 447}
+  v2_named_train     {'kept': 636, 'excluded': 2860, 'yolo_found': 636, 'has_gt': 630}
+  v2_named_test      {'kept': 118, 'excluded': 582, 'yolo_found': 118, 'has_gt': 111}

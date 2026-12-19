@@ -1,0 +1,11 @@
+test-6 questions answered by every run below: 2 (of 233)
+run                                         all  closed   open  won lost      p
+base (ClinFusion alone, full image)       100.0     0.0  100.0    0    0  1.000
+organ mask box + AlphaCLIP                100.0     0.0  100.0    0    0  1.000
+organ mask word + AlphaCLIP               100.0     0.0  100.0    0    0  1.000
+crop(box) only                            100.0     0.0  100.0    0    0  1.000
+crop(box) + AlphaCLIP                     100.0     0.0  100.0    0    0  1.000
+crop(word) only                           100.0     0.0  100.0    0    0  1.000
+crop(word) + AlphaCLIP                    100.0     0.0  100.0    0    0  1.000
+test 6 (GT disease box + AlphaCLIP)       100.0     0.0  100.0    0    0  1.000
+won / lost vs base on the same questions; p = McNemar (normal approx.). Judge Qwen3-14B, MediX protocol.

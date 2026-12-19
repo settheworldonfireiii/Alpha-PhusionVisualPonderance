@@ -1,0 +1,7 @@
+RadGenome test 6, box producer = deimv2_ft (best on held-out). Accuracy % (n), Qwen3-14B judge (MediX).
+  region found by deimv2_ft: 1996 / 1997 test questions (alpha with predicted box is generated only on those, as vindr_pred)
+  found subset      n  1996   base  42.2   alpha reference box  74.0   alpha predicted box  73.9
+  not-found subset  n     1   base   0.0   alpha reference box 100.0   alpha predicted box: no region (not generated)
+  pred vs base (found): gained 665 lost 32 McNemar p=4.88e-127
+  pred vs reference box (found): gained 10 lost 11 McNemar p=0.827
+  judge failures (pred): 0

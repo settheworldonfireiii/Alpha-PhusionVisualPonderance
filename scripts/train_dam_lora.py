@@ -44,13 +44,37 @@ def load_clinfusion():
     return ad.llm, ad.processor, ad.device
 
 
+def shard_llm(llm):
+    """Opt-in (CF_SHARD=1, user 11/12 'fixe toutes les OOM ... avec plusieurs GPU'): same model, same weights, same
+    inputs; only placement changes. The whole vision side (Qwen3-VL ViT + DINOv2/ConvNeXt fusion, and the region stage
+    attached to it, so call this AFTER attaching it) stays alone on the first visible GPU, where the large-image OOMs happened; the language model
+    is split over the other visible GPUs (accelerate hooks move activations between devices)."""
+    from accelerate import dispatch_model
+    n = torch.cuda.device_count()
+    layers = llm.model.language_model.layers
+    per = -(-len(layers) // (n - 1))
+    dm = {"model.visual": 0, "model.language_model.embed_tokens": 1, "model.language_model.rotary_emb": 1,
+          "model.language_model.norm": n - 1, "lm_head": n - 1}
+    if n == 2:  # one LM GPU cannot also hold the full-sequence logits of a large image: head on the vision GPU
+        dm["model.language_model.norm"] = dm["lm_head"] = 0
+    for i in range(len(layers)):
+        dm[f"model.language_model.layers.{i}"] = 1 + i // per
+    named = dict(llm.named_children()), dict(llm.model.named_children()), dict(llm.model.language_model.named_children())
+    missing = [k for k in named[2] if f"model.language_model.{k}" not in dm and k != "layers"]
+    missing += [k for k in named[1] if k not in ("visual", "language_model")]
+    missing += [k for k in named[0] if k not in ("model", "lm_head")]
+    assert not missing, f"unplaced modules: {missing}"
+    dispatch_model(llm, device_map=dm, main_device="cuda:0")
+    print(f"[CF_SHARD] vision on cuda:0, {len(layers)} LM layers over cuda:1..{n - 1}", flush=True)
+
+
 def build_model(args):
     llm, proc, dev = load_clinfusion()
     if not args.dam:
         return llm, proc, dev, None
     if getattr(args, "encoder", "dam") == "alpha":
         import alpha_stage as A
-        stage = A.attach_alpha(llm, getattr(args, "alpha_feat", "vector"), trainable=True)
+        stage = A.attach_alpha(llm, getattr(args, "alpha_feat", "vector"), trainable=getattr(args, "alpha_trainable", True))
     else:
         stage = D.attach_dam(llm, args.dam_mode, None if args.dam_ffn else False)
     return llm, proc, dev, stage
@@ -116,6 +140,8 @@ class Slake(torch.utils.data.Dataset):
 
 
 def source_image(q):
+    if "path" in q:  # opt-in by data (user 13/12, LoRA control on VQA-RAD / PathVQA rows): explicit image path
+        return Image.open(q["path"]).convert("RGB")
     return Image.open(f"{D.SLAKE_IMGS}/{q['image']}/source.jpg").convert("RGB")
 
 
@@ -152,13 +178,17 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--no-dam", dest="dam", action="store_false")
     ap.add_argument("--train-src", choices=["gt", "pred", "mix"], default="gt")
-    ap.add_argument("--regions", choices=["all", "named"], default="all")
+    ap.add_argument("--regions", choices=["all", "named", "none"], default="all")
     ap.add_argument("--dam-mode", choices=["full", "focal"], default="full")
     ap.add_argument("--encoder", choices=["dam", "alpha"], default="dam", help="region encoder of the stage")
-    ap.add_argument("--alpha-feat", choices=["vector", "patch"], default="vector", help="--encoder alpha")
+    ap.add_argument("--alpha-feat", choices=["vector", "patch", "medsig", "both"], default="vector", help="--encoder alpha")
     ap.add_argument("--pred-dir", default=f"{D.PROC}/pred_ft")
     ap.add_argument("--mix-seed", type=int, default=0)
     ap.add_argument("--max-regions", type=int, default=8)
+    ap.add_argument("--no-lora", dest="lora", action="store_false",
+                    help="user 06/12: no LoRA on the LLM (ClinFusion frozen), as in test 6")
+    ap.add_argument("--freeze-alpha", dest="alpha_trainable", action="store_false",
+                    help="user 06/12: AlphaCLIP encoder frozen, as in test 6 (only the stage is trained)")
     ap.add_argument("--no-dam-ffn", dest="dam_ffn", action="store_false",
                     help="DAM stage without FFNs (ClinFusion's stages have them); only if memory runs out")
     ap.add_argument("--epochs", type=float, default=2)
@@ -181,10 +211,12 @@ def main():
     llm, proc, dev, stage = build_model(a)
     for p in llm.parameters():
         p.requires_grad_(False)
-    add_lora(llm, a)
+    if a.lora:
+        add_lora(llm, a)
     if stage is not None:
-        for p in stage.parameters():
-            p.requires_grad_(True)
+        for n, p in stage.named_parameters():
+            frozen_enc = n.startswith("encoder.") and not getattr(stage.encoder, "trainable", True)
+            p.requires_grad_(not frozen_enc)
     llm.eval()  # frozen parts keep eval behaviour (ClinFusion's encoder dropout etc.)
     if stage is not None:
         stage.train()
@@ -217,6 +249,9 @@ def main():
         total = min(total, a.max_steps)
     warm = max(1, int(a.warmup * total))
     print(f"{len(rows)} questions, {len(dl)} batches/epoch, {total} optimizer steps", flush=True)
+    answer_loss = None
+    if os.environ.get("CF_ANSWER_LOGITS") == "1":  # opt-in 15/12 (OOM fix): same loss, logits only at answer positions
+        from train_alpha import answer_loss
 
     log = open(os.path.join(a.out, "train_log.jsonl"), "a")
     step, micro, t0, run_loss, run_n, nreg_sum = 0, 0, time.time(), 0.0, 0, 0
@@ -227,7 +262,7 @@ def main():
             if stage is not None:
                 stage.set_regions(regions)
             with torch.autocast("cuda", dtype=torch.bfloat16):
-                out = llm(**model_inputs(enc, dev, llm))
+                out = answer_loss(llm, model_inputs(enc, dev, llm)) if answer_loss else llm(**model_inputs(enc, dev, llm))
             (out.loss / a.accum).backward()
             run_loss += out.loss.item(); run_n += 1; nreg_sum += sum(nregs)
             micro += 1

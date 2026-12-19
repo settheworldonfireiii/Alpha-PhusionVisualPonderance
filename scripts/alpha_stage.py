@@ -74,7 +74,17 @@ class AlphaClipEncoder(nn.Module):
         return h.permute(1, 0, 2)[:, 1:]
 
 
+FEAT = "vector"  # set by attach_alpha; medsig / both (user 15/12): inputs prepared by medsig_stage.py
+
+
 def region_inputs(pil, masks):
+    if FEAT in ("medsig", "both"):
+        import medsig_stage
+        return medsig_stage.region_inputs(FEAT, pil, masks)
+    return alpha_region_inputs(pil, masks)
+
+
+def alpha_region_inputs(pil, masks):
     """pil RGB, masks: list of HxW bool. -> (x [R,4,336,336], aux [R,64,64]) or (None, None)."""
     if not masks:
         return None, None
@@ -109,12 +119,19 @@ class AlphaStage(D.DamStage):
 def attach_alpha(llm, feat, trainable=False):
     vis = llm.model.visual
     assert "cascade" in vis.fusion_type and "cross_attn_local" in vis.fusion_type, vis.fusion_type
-    enc = AlphaClipEncoder(feat, trainable)
-    stage = AlphaStage(enc, vis.original_enc_hid_size, vis.local_field, vis.use_ffn, len(vis.deepstack_fusion_projector))
+    global FEAT
+    FEAT = feat
+    if feat in ("medsig", "both"):  # user 15/12: MedSigLIP in place of / side by side with AlphaCLIP, always frozen
+        import medsig_stage
+        assert not trainable, "medsig / both: frozen encoders only"
+        stage = medsig_stage.make(feat, vis); enc = stage.encoder
+    else:
+        enc = AlphaClipEncoder(feat, trainable)
+        stage = AlphaStage(enc, vis.original_enc_hid_size, vis.local_field, vis.use_ffn, len(vis.deepstack_fusion_projector))
     dev = next(vis.parameters()).device
     stage = stage.to(device=dev, dtype=torch.float32)
     if not trainable:  # frozen: bf16 weights; trained: fp32 master weights under bf16 autocast (as DAM)
-        enc.vit.to(torch.bfloat16)
+        (enc.vit if hasattr(enc, "vit") else enc).to(torch.bfloat16)
     vis.dam_stage = stage  # same attribute name as DAM, so the hooks and save/load code are shared
     vis.fusion_projector = D._MainHook(stage, vis.fusion_projector)
     vis.deepstack_fusion_projector = nn.ModuleList(

@@ -1,0 +1,23 @@
+{
+ "best": "llm_t40_organ",
+ "worst": "rules_t50_all",
+ "closest_to_mean": "rules_t40_all",
+ "mean": 89.16071428571428,
+ "seeds": {
+  "llm_t40_organ": [
+   0,
+   3,
+   5
+  ],
+  "rules_t50_all": [
+   4,
+   2,
+   5
+  ],
+  "rules_t40_all": [
+   4,
+   1,
+   3
+  ]
+ }
+}

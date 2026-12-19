@@ -1,0 +1,22 @@
+run_testsrc                           all  closed   open     n  failed
+base                                 89.4    94.0   85.9   700       0
+nodam                                91.1    94.7   88.4   700       0
+stage_gt_all_gt                      80.7    84.4   77.9   700       0
+stage_gt_all_mix                     80.7    84.4   77.9   700       0
+stage_gt_all_pred                    80.4    84.4   77.4   700       0
+stage_gt_named_gt                    88.7    93.0   85.4   700       0
+stage_gt_named_mix                   88.7    93.0   85.4   700       0
+stage_gt_named_pred                  88.7    93.0   85.4   700       0
+stage_mix_all_gt                     87.6    92.7   83.7   700       0
+stage_mix_all_mix                    87.4    92.7   83.4   700       0
+stage_mix_all_pred                   87.3    92.4   83.4   700       0
+stage_mix_named_gt                   90.3    94.4   87.2   700       0
+stage_mix_named_mix                  90.3    94.4   87.2   700       0
+stage_mix_named_pred                 90.3    94.4   87.2   700       0
+stage_pred_all_gt                    88.3    92.1   85.4   700       0
+stage_pred_all_mix                   88.3    92.1   85.4   700       0
+stage_pred_all_pred                  88.3    92.1   85.4   700       0
+stage_pred_named_gt                  80.9    86.4   76.6   700       0
+stage_pred_named_mix                 81.0    86.4   76.9   700       0
+stage_pred_named_pred                80.9    86.4   76.6   700       0
+Reference, same 700 questions, vLLM path (slake_results): ClinFusion 89.4 (closed 94.0, open 85.9), MediX-R1-30B 70.6 (84.4 / 60.1).

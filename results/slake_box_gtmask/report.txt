@@ -1,0 +1,14 @@
+Test 6 on SLAKE, 82 CT/MRI disease-box test questions (X-ray excluded), same stage runs/alpha_vector; accuracy % (n)
+run                                all      closed        open          CT         MRI
+base (test 6)               67.1( 82)  78.9( 19)  63.5( 63)  82.4( 17)  63.1( 65)
+stage+SAM3 (test 6)         78.0( 82)  89.5( 19)  74.6( 63) 100.0( 17)  72.3( 65)
+stage+SAM3 (regen 11/12)    79.3( 82)  89.5( 19)  76.2( 63) 100.0( 17)  73.8( 65)
+stage+GT masks              79.3( 82)  89.5( 19)  76.2( 63) 100.0( 17)  73.8( 65)
+stage+GT masks vs stage+SAM3 (regen 11/12): gained 0 lost 0 McNemar p=1
+stage+GT masks vs base (test 6): gained 15 lost 5 McNemar p=0.0253
+stage+SAM3 (regen 11/12) vs base (test 6): gained 15 lost 5 McNemar p=0.0253
+stage+SAM3 (regen 11/12) vs stage+SAM3 (test 6): gained 1 lost 0 McNemar p=0.317
+failed judgements: {'base (test 6)': 0, 'stage+SAM3 (test 6)': 0, 'stage+SAM3 (regen 11/12)': 0, 'stage+GT masks': 0}
+Generated responses GT masks vs SAM3 masks: 0 of 82 differ (identical text).
+Stage inputs GT vs SAM3 masks (63 regions): AlphaCLIP region vector cosine mean 0.9968 (min 0.9846); region footprint on the
+16x16 token grid IoU mean 0.91 (min 0.50); pixel Dice 0.749.

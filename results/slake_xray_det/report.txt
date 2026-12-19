@@ -1,0 +1,21 @@
+SLAKE test 6, X-ray questions (151). W/L vs ClinFusion alone, McNemar exact p.
+No predicted region -> ClinFusion alone's answer. Retrained stage: best seed shown (user 13/12), all seeds listed below.
+ClinFusion alone                                     regions   0/151   72.8  W  0 L  0  p=1.000
+test 6 (GT disease box)                              regions 151/151   77.5  W 18 L 11  p=0.265
+YOLO26x-VinDr fine-tuned + test-6 weights as is      regions  80/151   72.8  W  5 L  5  p=1.000
+YOLO26x-VinDr fine-tuned + retrained s1 (best seed)  regions  80/151   76.8  W  7 L  1  p=0.070
+DEIMv2-X fine-tuned + test-6 weights as is           regions  47/151   74.8  W  5 L  2  p=0.453
+DEIMv2-X fine-tuned + retrained s4 (best seed)       regions  47/151   76.2  W  6 L  1  p=0.125
+all retrained seeds:
+   YOLO26x-VinDr fine-tuned retrained s0: 74.8
+   YOLO26x-VinDr fine-tuned retrained s1: 76.8
+   YOLO26x-VinDr fine-tuned retrained s2: 74.2
+   YOLO26x-VinDr fine-tuned retrained s3: 75.5
+   YOLO26x-VinDr fine-tuned retrained s4: 63.6
+   YOLO26x-VinDr fine-tuned retrained s5: 75.5
+   DEIMv2-X fine-tuned retrained s0: 72.8
+   DEIMv2-X fine-tuned retrained s1: 74.2
+   DEIMv2-X fine-tuned retrained s2: 74.8
+   DEIMv2-X fine-tuned retrained s3: 74.8
+   DEIMv2-X fine-tuned retrained s4: 76.2
+   DEIMv2-X fine-tuned retrained s5: 74.2

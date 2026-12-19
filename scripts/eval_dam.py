@@ -29,11 +29,17 @@ def read_jsonl(p):
 
 def test_rows():
     import dam_stage as D
+    if os.environ.get("EVALDAM_ROWS"):  # opt-in (user 13/12, LoRA control): test rows from a jsonl (medix_id, jpg, ...)
+        return read_jsonl(os.environ["EVALDAM_ROWS"])
     medix = read_jsonl(D.MEDIX_ITEMS)
     qs = read_jsonl(f"{D.PROC}/questions_test.jsonl")
     assert len(medix) == len(qs) and all(m["question"] == q["question"] and m["answer"] == q["answer"]
                                          for m, q in zip(medix, qs)), "medix_items and SLAKE test out of order"
-    return [dict(q, medix_id=m["id"], jpg=m["image"]) for m, q in zip(medix, qs) if q["modality"] != "X-Ray"]
+    rows = [dict(q, medix_id=m["id"], jpg=m["image"]) for m, q in zip(medix, qs) if q["modality"] != "X-Ray"]
+    if os.environ.get("SLAKE_QDIR"):  # m97b (user 09/12): keep only the filtered rows, with their own fields
+        own = {q["id"]: q for q in read_jsonl(os.path.join(os.environ["SLAKE_QDIR"], "questions_test.jsonl"))}
+        rows = [dict(r, **own[r["id"]]) for r in rows if r["id"] in own]
+    return rows
 
 
 def gen(a):
@@ -51,9 +57,11 @@ def gen(a):
     llm, proc, dev, stage = T.build_model(argparse.Namespace(dam=cfg.dam, dam_mode=getattr(cfg, "dam_mode", None),
                                                             dam_ffn=getattr(cfg, "dam_ffn", True),
                                                             encoder=getattr(cfg, "encoder", "dam"),
-                                                            alpha_feat=getattr(cfg, "alpha_feat", "vector")))
+                                                            alpha_feat=getattr(cfg, "alpha_feat", "vector"),
+                                                            alpha_trainable=getattr(cfg, "alpha_trainable", True)))
     if a.run != "base":
-        T.add_lora(llm, cfg)
+        if getattr(cfg, "lora", True):
+            T.add_lora(llm, cfg)
         print("loaded", T.load_trainable(llm, os.path.join(a.run, "trainable.pt")), "tensors", flush=True)
     llm.eval()
     rows = test_rows()

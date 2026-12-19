@@ -1,0 +1,1 @@
+cd /scratch.global/radke149/mask_protocol; export HF_HOME=/scratch.global/radke149/fastdllm/hf_cache; CUDA_VISIBLE_DEVICES=0 /scratch.global/radke149/envs/slake-clinfusion/bin/python scripts/_gtmask_feat.py 2>&1 | grep -v Warn | tail -n 3

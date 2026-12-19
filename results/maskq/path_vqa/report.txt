@@ -1,0 +1,15 @@
+path_vqa: 2014 test questions naming a term; predicted masks (maskq_assemble.py)
+-- questions with a non-empty box-version mask: 1867
+run                 all       closed         open   base_wrong   base_right  failed
+base         80.2(1867)   92.7(1499)   29.6( 368)    0.0( 369)  100.0(1498)       0
+box          79.3(1867)   92.5(1499)   25.5( 368)   24.9( 369)   92.7(1498)       0
+-- questions with a non-empty word-version mask: 1867
+run                 all       closed         open   base_wrong   base_right  failed
+base         80.2(1867)   92.7(1499)   29.6( 368)    0.0( 369)  100.0(1498)       0
+word         80.6(1867)   93.6(1499)   27.4( 368)   24.9( 369)   94.3(1498)       0
+-- questions with a non-empty both-version masks: 1867
+run                 all       closed         open   base_wrong   base_right  failed
+base         80.2(1867)   92.7(1499)   29.6( 368)    0.0( 369)  100.0(1498)       0
+box          79.3(1867)   92.5(1499)   25.5( 368)   24.9( 369)   92.7(1498)       0
+word         80.6(1867)   93.6(1499)   27.4( 368)   24.9( 369)   94.3(1498)       0
+Columns: accuracy % (n). base = ClinFusion alone (HF path), same questions. box = stage trained and tested with box-version masks, word = with word-version masks. Judge Qwen3-14B, MediX protocol.

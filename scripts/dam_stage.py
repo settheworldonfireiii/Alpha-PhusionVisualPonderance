@@ -120,7 +120,7 @@ def region_inputs(pil, masks, mode, mean, std):
 def select_masks(label_map, named_codes, regions, max_regions):
     """label_map: HxW uint8 class codes (0 = background) or None.
     regions='all': every structure in the map (largest first); 'named': only the structures the question names."""
-    if label_map is None:
+    if label_map is None or regions == "none":  # 'none' (user 06/12): stage-only control without any region
         return []
     codes, counts = np.unique(label_map, return_counts=True)
     present = {int(c): int(n) for c, n in zip(codes, counts) if c != 0}
@@ -289,9 +289,14 @@ PROC = f"{P}/slake_proc"
 MEDIX_ITEMS = "/scratch.global/radke149/slake_compare/slake_results/medix_items.jsonl"
 
 
+def qdir():
+    """m97b (user 09/12): SLAKE_QDIR overrides the questions directory (filtered rows, own named_codes / has_gt_mask)."""
+    return os.environ.get("SLAKE_QDIR") or PROC
+
+
 def load_questions(split):
     """English SLAKE questions, X-ray excluded (user: 'ignorer les radios')."""
-    return [q for q in map(json.loads, open(f"{PROC}/questions_{split}.jsonl")) if q["modality"] != "X-Ray"]
+    return [q for q in map(json.loads, open(f"{qdir()}/questions_{split}.jsonl")) if q["modality"] != "X-Ray"]
 
 
 def _coin(img, seed):
@@ -304,7 +309,8 @@ def label_map_for(img, split, src, pred_dir, has_gt, seed=0):
     (fixed by seed) between gt and pred, pred whenever the image has no GT mask."""
     if src == "mix":
         src = "gt" if (has_gt and _coin(img, seed)) else "pred"
-    path = f"{PROC}/gt/{img}.png" if src == "gt" else f"{pred_dir}/{split}/{img}.png"
+    gt_dir = os.environ.get("SLAKE_GTDIR") or f"{PROC}/gt"  # m97b (user 09/12): GT-box -> Medical-SAM3 label maps
+    path = f"{gt_dir}/{img}.png" if src == "gt" else f"{pred_dir}/{split}/{img}.png"
     if src == "gt" and not has_gt:
         return None
     assert os.path.exists(path), f"missing mask file {path}"

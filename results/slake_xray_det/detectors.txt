@@ -1,0 +1,10 @@
+YOLO26x-VinDr fine-tuned: threshold 0.15 chosen on 12 held-out train images (F1 at IoU>=0.1: 0.05:0.10, 0.10:0.11, 0.15:0.12, 0.20:0.00, 0.25:0.00, 0.30:0.00, 0.40:0.00, 0.50:0.00)
+   val  conf>=0.05: F1@0.5 0.000  mean best same-class IoU 0.010  images with a box 6/12
+   val  conf>=0.15: F1@0.5 0.000  mean best same-class IoU 0.010  images with a box 3/12
+   test conf>=0.05: F1@0.5 0.377  mean best same-class IoU 0.268  images with a box 20/30
+   test conf>=0.15: F1@0.5 0.367  mean best same-class IoU 0.249  images with a box 18/30
+DEIMv2-X fine-tuned: threshold 0.50 chosen on 12 held-out train images (F1 at IoU>=0.5: 0.05:0.04, 0.10:0.04, 0.15:0.03, 0.20:0.05, 0.25:0.05, 0.30:0.04, 0.40:0.07, 0.50:0.12)
+   val  conf>=0.05: F1@0.5 0.039  mean best same-class IoU 0.408  images with a box 12/12
+   val  conf>=0.50: F1@0.5 0.118  mean best same-class IoU 0.047  images with a box 3/12
+   test conf>=0.05: F1@0.5 0.063  mean best same-class IoU 0.548  images with a box 30/30
+   test conf>=0.50: F1@0.5 0.267  mean best same-class IoU 0.152  images with a box 12/30
